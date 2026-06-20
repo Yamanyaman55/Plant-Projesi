@@ -1,0 +1,14 @@
+torch
+torchvision
+numpy
+matplotlib
+pillow
+scikit-learn
+
+fastapi
+uvicorn
+python-multipart
+opencv-python-headless
+SQLAlchemy
+psycopg2-binary
+
